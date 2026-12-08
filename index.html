@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Filmska baza</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container-fluid">
+
+    <div class="row">
+      <div class="col-12 p-3" id="glava">
+        <a href="index.html">Filmska baza</a>
+      </div>
+    </div>
+
+    <div class="row mt-3">
+
+      <div class="col-md-6">
+        <div class="d-flex gap-2">
+          <div class="input-group">
+            <input type="text" class="form-control" id="zanr-vnos">
+            <button class="btn btn-outline-secondary" id="zanr-dodaj" disabled>Dodaj</button>
+          </div>
+          <button class="btn btn-danger" id="zanr-brisi" disabled>Briši</button>
+        </div>
+
+        <ul class="list-group mt-4" id="seznam-zanrov">
+          <li class="list-group-item list-group-item-action">Drama</li>
+          <li class="list-group-item list-group-item-action">Triler</li>
+          <li class="list-group-item list-group-item-action">Grozljivka</li>
+        </ul>
+      </div>
+
+      <div class="col-md-6">
+        <div class="input-group">
+          <input type="text" class="form-control" id="film-vnos">
+          <button class="btn btn-primary" id="film-dodaj" disabled>Dodaj</button>
+        </div>
+
+        <table class="table table-striped mt-4" id="tabela-filmov">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Film</th>
+              <th>Žanr</th>
+              <th>Datum vnosa</th>
+            </tr>
+          </thead>
+          <tbody>
+          </tbody>
+        </table>
+
+        <button class="btn btn-danger" id="film-brisi" disabled>Briši</button>
+      </div>
+
+    </div>
+
+    <div class="row mt-3">
+      <div class="col-12 p-3" id="noga">
+        Avtor: Gal Pungartnik
+      </div>
+    </div>
+
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
