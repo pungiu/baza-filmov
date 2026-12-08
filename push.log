@@ -1,0 +1,193 @@
+19:22:09.497156 git.c:463               trace: built-in: git push -v -u origin main
+19:22:09.497347 run-command.c:659       trace: run_command: GIT_DIR=.git git remote-https origin https://github.com/pungiu/baza-filmov.git
+19:22:09.498284 git.c:749               trace: exec: git-remote-https origin https://github.com/pungiu/baza-filmov.git
+19:22:09.498308 run-command.c:659       trace: run_command: git-remote-https origin https://github.com/pungiu/baza-filmov.git
+Pushing to https://github.com/pungiu/baza-filmov.git
+19:22:09.501796 http.c:845              == Info: Couldn't find host github.com in the .netrc file; using defaults
+19:22:09.505406 http.c:845              == Info: Host github.com:443 was resolved.
+19:22:09.505415 http.c:845              == Info: IPv6: (none)
+19:22:09.505417 http.c:845              == Info: IPv4: 4.163.8.144
+19:22:09.505431 http.c:845              == Info:   Trying 4.163.8.144:443...
+19:22:09.538531 http.c:845              == Info: Connected to github.com (4.163.8.144) port 443
+19:22:09.555489 http.c:845              == Info: found 338 certificates in /etc/ssl/certs
+19:22:09.555519 http.c:845              == Info: GnuTLS ciphers: NORMAL:-ARCFOUR-128:-CTYPE-ALL:+CTYPE-X509:-VERS-SSL3.0
+19:22:09.555533 http.c:845              == Info: ALPN: curl offers h2,http/1.1
+19:22:09.588502 http.c:845              == Info: SSL connection using TLS1.3 / ECDHE_RSA_AES_128_GCM_SHA256
+19:22:09.589809 http.c:845              == Info:   server certificate verification OK
+19:22:09.589812 http.c:845              == Info:   server certificate status verification SKIPPED
+19:22:09.589856 http.c:845              == Info:   common name: github.com (matched)
+19:22:09.589858 http.c:845              == Info:   server certificate expiration date OK
+19:22:09.589860 http.c:845              == Info:   server certificate activation date OK
+19:22:09.589864 http.c:845              == Info:   certificate public key: EC/ECDSA
+19:22:09.589865 http.c:845              == Info:   certificate version: #3
+19:22:09.589871 http.c:845              == Info:   subject: CN=github.com
+19:22:09.589875 http.c:845              == Info:   start date: Fri, 30 Oct 2026 00:00:00 GMT
+19:22:09.589877 http.c:845              == Info:   expire date: Wed, 27 Jan 2027 23:59:59 GMT
+19:22:09.589886 http.c:845              == Info:   issuer: C=GB,O=Sectigo Limited,CN=Sectigo Public Server Authentication CA DV E36
+19:22:09.589892 http.c:845              == Info: ALPN: server accepted h2
+19:22:09.589923 http.c:845              == Info: using HTTP/2
+19:22:09.589941 http.c:845              == Info: [HTTP/2] [1] OPENED stream for https://github.com/pungiu/baza-filmov.git/info/refs?service=git-receive-pack
+19:22:09.589944 http.c:845              == Info: [HTTP/2] [1] [:method: GET]
+19:22:09.589945 http.c:845              == Info: [HTTP/2] [1] [:scheme: https]
+19:22:09.589946 http.c:845              == Info: [HTTP/2] [1] [:authority: github.com]
+19:22:09.589948 http.c:845              == Info: [HTTP/2] [1] [:path: /pungiu/baza-filmov.git/info/refs?service=git-receive-pack]
+19:22:09.589949 http.c:845              == Info: [HTTP/2] [1] [user-agent: git/2.43.0]
+19:22:09.589950 http.c:845              == Info: [HTTP/2] [1] [accept: */*]
+19:22:09.589951 http.c:845              == Info: [HTTP/2] [1] [accept-encoding: deflate, gzip, br, zstd]
+19:22:09.589953 http.c:845              == Info: [HTTP/2] [1] [accept-language: en-US, *;q=0.9]
+19:22:09.589954 http.c:845              == Info: [HTTP/2] [1] [pragma: no-cache]
+19:22:09.589970 http.c:792              => Send header, 0000000221 bytes (0x000000dd)
+19:22:09.589973 http.c:804              => Send header: GET /pungiu/baza-filmov.git/info/refs?service=git-receive-pack HTTP/2
+19:22:09.589974 http.c:804              => Send header: Host: github.com
+19:22:09.589976 http.c:804              => Send header: User-Agent: git/2.43.0
+19:22:09.589976 http.c:804              => Send header: Accept: */*
+19:22:09.589978 http.c:804              => Send header: Accept-Encoding: deflate, gzip, br, zstd
+19:22:09.589979 http.c:804              => Send header: Accept-Language: en-US, *;q=0.9
+19:22:09.589980 http.c:804              => Send header: Pragma: no-cache
+19:22:09.589982 http.c:804              => Send header:
+19:22:09.766505 http.c:792              <= Recv header, 0000000013 bytes (0x0000000d)
+19:22:09.766509 http.c:804              <= Recv header: HTTP/2 401
+19:22:09.766512 http.c:792              <= Recv header, 0000000026 bytes (0x0000001a)
+19:22:09.766514 http.c:804              <= Recv header: server: GitHub-Babel/3.0
+19:22:09.766516 http.c:792              <= Recv header, 0000000054 bytes (0x00000036)
+19:22:09.766517 http.c:804              <= Recv header: content-security-policy: default-src 'none'; sandbox
+19:22:09.766519 http.c:792              <= Recv header, 0000000041 bytes (0x00000029)
+19:22:09.766520 http.c:804              <= Recv header: content-type: text/plain; charset=UTF-8
+19:22:09.766521 http.c:792              <= Recv header, 0000000045 bytes (0x0000002d)
+19:22:09.766523 http.c:804              <= Recv header: strict-transport-security: max-age=31536000
+19:22:09.766524 http.c:792              <= Recv header, 0000000040 bytes (0x00000028)
+19:22:09.766526 http.c:804              <= Recv header: www-authenticate: Basic realm="GitHub"
+19:22:09.766529 http.c:792              <= Recv header, 0000000020 bytes (0x00000014)
+19:22:09.766530 http.c:804              <= Recv header: content-length: 26
+19:22:09.766532 http.c:792              <= Recv header, 0000000037 bytes (0x00000025)
+19:22:09.766533 http.c:804              <= Recv header: date: Tue, 08 Dec 2026 18:22:09 GMT
+19:22:09.766535 http.c:792              <= Recv header, 0000000023 bytes (0x00000017)
+19:22:09.766537 http.c:804              <= Recv header: x-frame-options: DENY
+19:22:09.766539 http.c:792              <= Recv header, 0000000057 bytes (0x00000039)
+19:22:09.766540 http.c:804              <= Recv header: x-github-request-id: A194:112C31:1AB323:489F72:6B184AD1
+19:22:09.766542 http.c:792              <= Recv header, 0000000040 bytes (0x00000028)
+19:22:09.766544 http.c:804              <= Recv header: x-github-edge-region: switzerlandnorth
+19:22:09.766546 http.c:792              <= Recv header, 0000000002 bytes (0x00000002)
+19:22:09.766548 http.c:804              <= Recv header:
+19:22:09.766555 http.c:845              == Info: Connection #0 to host github.com left intact
+19:22:09.766585 run-command.c:659       trace: run_command: 'git credential-store get'
+19:22:09.768542 git.c:463               trace: built-in: git credential-store get
+19:22:29.320203 http.c:845              == Info: Found bundle for host: 0x56323059eb40 [can multiplex]
+19:22:29.320216 http.c:845              == Info: Re-using existing connection with host github.com
+19:22:29.320234 http.c:845              == Info: Server auth using Basic with user 'pungiu'
+19:22:29.320268 http.c:845              == Info: [HTTP/2] [3] OPENED stream for https://github.com/pungiu/baza-filmov.git/info/refs?service=git-receive-pack
+19:22:29.320274 http.c:845              == Info: [HTTP/2] [3] [:method: GET]
+19:22:29.320276 http.c:845              == Info: [HTTP/2] [3] [:scheme: https]
+19:22:29.320279 http.c:845              == Info: [HTTP/2] [3] [:authority: github.com]
+19:22:29.320281 http.c:845              == Info: [HTTP/2] [3] [:path: /pungiu/baza-filmov.git/info/refs?service=git-receive-pack]
+19:22:29.320285 http.c:845              == Info: [HTTP/2] [3] [authorization: Basic <redacted>]
+19:22:29.320286 http.c:845              == Info: [HTTP/2] [3] [user-agent: git/2.43.0]
+19:22:29.320288 http.c:845              == Info: [HTTP/2] [3] [accept: */*]
+19:22:29.320290 http.c:845              == Info: [HTTP/2] [3] [accept-encoding: deflate, gzip, br, zstd]
+19:22:29.320291 http.c:845              == Info: [HTTP/2] [3] [accept-language: en-US, *;q=0.9]
+19:22:29.320293 http.c:845              == Info: [HTTP/2] [3] [pragma: no-cache]
+19:22:29.320345 http.c:792              => Send header, 0000000380 bytes (0x0000017c)
+19:22:29.320349 http.c:804              => Send header: GET /pungiu/baza-filmov.git/info/refs?service=git-receive-pack HTTP/2
+19:22:29.320351 http.c:804              => Send header: Host: github.com
+19:22:29.320352 http.c:804              => Send header: Authorization: Basic <redacted>
+19:22:29.320353 http.c:804              => Send header: User-Agent: git/2.43.0
+19:22:29.320353 http.c:804              => Send header: Accept: */*
+19:22:29.320354 http.c:804              => Send header: Accept-Encoding: deflate, gzip, br, zstd
+19:22:29.320355 http.c:804              => Send header: Accept-Language: en-US, *;q=0.9
+19:22:29.320356 http.c:804              => Send header: Pragma: no-cache
+19:22:29.320357 http.c:804              => Send header:
+19:22:29.661014 http.c:792              <= Recv header, 0000000013 bytes (0x0000000d)
+19:22:29.661021 http.c:804              <= Recv header: HTTP/2 200
+19:22:29.661027 http.c:792              <= Recv header, 0000000026 bytes (0x0000001a)
+19:22:29.661028 http.c:804              <= Recv header: server: GitHub-Babel/3.0
+19:22:29.661031 http.c:792              <= Recv header, 0000000060 bytes (0x0000003c)
+19:22:29.661032 http.c:804              <= Recv header: content-type: application/x-git-receive-pack-advertisement
+19:22:29.661034 http.c:792              <= Recv header, 0000000054 bytes (0x00000036)
+19:22:29.661035 http.c:804              <= Recv header: content-security-policy: default-src 'none'; sandbox
+19:22:29.661037 http.c:792              <= Recv header, 0000000040 bytes (0x00000028)
+19:22:29.661039 http.c:804              <= Recv header: expires: Fri, 01 Jan 1980 00:00:00 GMT
+19:22:29.661040 http.c:792              <= Recv header, 0000000018 bytes (0x00000012)
+19:22:29.661041 http.c:804              <= Recv header: pragma: no-cache
+19:22:29.661043 http.c:792              <= Recv header, 0000000053 bytes (0x00000035)
+19:22:29.661044 http.c:804              <= Recv header: cache-control: no-cache, max-age=0, must-revalidate
+19:22:29.661046 http.c:792              <= Recv header, 0000000023 bytes (0x00000017)
+19:22:29.661047 http.c:804              <= Recv header: vary: Accept-Encoding
+19:22:29.661048 http.c:792              <= Recv header, 0000000045 bytes (0x0000002d)
+19:22:29.661050 http.c:804              <= Recv header: strict-transport-security: max-age=31536000
+19:22:29.661051 http.c:792              <= Recv header, 0000000037 bytes (0x00000025)
+19:22:29.661052 http.c:804              <= Recv header: date: Tue, 08 Dec 2026 18:22:29 GMT
+19:22:29.661054 http.c:792              <= Recv header, 0000000023 bytes (0x00000017)
+19:22:29.661055 http.c:804              <= Recv header: x-frame-options: DENY
+19:22:29.661057 http.c:792              <= Recv header, 0000000057 bytes (0x00000039)
+19:22:29.661058 http.c:804              <= Recv header: x-github-request-id: A194:112C31:1AB91A:48B40C:6B184AD1
+19:22:29.661060 http.c:792              <= Recv header, 0000000040 bytes (0x00000028)
+19:22:29.661061 http.c:804              <= Recv header: x-github-edge-region: switzerlandnorth
+19:22:29.661063 http.c:792              <= Recv header, 0000000002 bytes (0x00000002)
+19:22:29.661065 http.c:804              <= Recv header:
+19:22:29.661075 http.c:845              == Info: Connection #0 to host github.com left intact
+19:22:29.661094 run-command.c:659       trace: run_command: 'git credential-store store'
+19:22:29.663137 git.c:463               trace: built-in: git credential-store store
+19:22:29.663754 run-command.c:659       trace: run_command: git send-pack --stateless-rpc --helper-status --thin --verbose --no-progress https://github.com/pungiu/baza-filmov.git/ --stdin
+19:22:29.665141 git.c:463               trace: built-in: git send-pack --stateless-rpc --helper-status --thin --verbose --no-progress https://github.com/pungiu/baza-filmov.git/ --stdin
+19:22:29.668931 run-command.c:659       trace: run_command: git pack-objects --all-progress-implied --revs --stdout --thin --delta-base-offset -q
+19:22:29.669958 git.c:463               trace: built-in: git pack-objects --all-progress-implied --revs --stdout --thin --delta-base-offset -q
+POST git-receive-pack (1938 bytes)
+19:22:29.672624 http.c:845              == Info: Found bundle for host: 0x56323059eb40 [can multiplex]
+19:22:29.672636 http.c:845              == Info: Re-using existing connection with host github.com
+19:22:29.672646 http.c:845              == Info: Server auth using Basic with user 'pungiu'
+19:22:29.672667 http.c:845              == Info: [HTTP/2] [5] OPENED stream for https://github.com/pungiu/baza-filmov.git/git-receive-pack
+19:22:29.672669 http.c:845              == Info: [HTTP/2] [5] [:method: POST]
+19:22:29.672670 http.c:845              == Info: [HTTP/2] [5] [:scheme: https]
+19:22:29.672672 http.c:845              == Info: [HTTP/2] [5] [:authority: github.com]
+19:22:29.672673 http.c:845              == Info: [HTTP/2] [5] [:path: /pungiu/baza-filmov.git/git-receive-pack]
+19:22:29.672676 http.c:845              == Info: [HTTP/2] [5] [authorization: Basic <redacted>]
+19:22:29.672677 http.c:845              == Info: [HTTP/2] [5] [user-agent: git/2.43.0]
+19:22:29.672678 http.c:845              == Info: [HTTP/2] [5] [accept-encoding: deflate, gzip, br, zstd]
+19:22:29.672679 http.c:845              == Info: [HTTP/2] [5] [content-type: application/x-git-receive-pack-request]
+19:22:29.672681 http.c:845              == Info: [HTTP/2] [5] [accept: application/x-git-receive-pack-result]
+19:22:29.672682 http.c:845              == Info: [HTTP/2] [5] [accept-language: en-US, *;q=0.9]
+19:22:29.672683 http.c:845              == Info: [HTTP/2] [5] [content-length: 1938]
+19:22:29.672734 http.c:792              => Send header, 0000000455 bytes (0x000001c7)
+19:22:29.672740 http.c:804              => Send header: POST /pungiu/baza-filmov.git/git-receive-pack HTTP/2
+19:22:29.672741 http.c:804              => Send header: Host: github.com
+19:22:29.672742 http.c:804              => Send header: Authorization: Basic <redacted>
+19:22:29.672743 http.c:804              => Send header: User-Agent: git/2.43.0
+19:22:29.672744 http.c:804              => Send header: Accept-Encoding: deflate, gzip, br, zstd
+19:22:29.672745 http.c:804              => Send header: Content-Type: application/x-git-receive-pack-request
+19:22:29.672746 http.c:804              => Send header: Accept: application/x-git-receive-pack-result
+19:22:29.672747 http.c:804              => Send header: Accept-Language: en-US, *;q=0.9
+19:22:29.672748 http.c:804              => Send header: Content-Length: 1938
+19:22:29.672749 http.c:804              => Send header:
+19:22:30.488371 http.c:792              <= Recv header, 0000000013 bytes (0x0000000d)
+19:22:30.488377 http.c:804              <= Recv header: HTTP/2 200
+19:22:30.488382 http.c:792              <= Recv header, 0000000026 bytes (0x0000001a)
+19:22:30.488383 http.c:804              <= Recv header: server: GitHub-Babel/3.0
+19:22:30.488385 http.c:792              <= Recv header, 0000000053 bytes (0x00000035)
+19:22:30.488406 http.c:804              <= Recv header: content-type: application/x-git-receive-pack-result
+19:22:30.488408 http.c:792              <= Recv header, 0000000054 bytes (0x00000036)
+19:22:30.488410 http.c:804              <= Recv header: content-security-policy: default-src 'none'; sandbox
+19:22:30.488411 http.c:792              <= Recv header, 0000000040 bytes (0x00000028)
+19:22:30.488412 http.c:804              <= Recv header: expires: Fri, 01 Jan 1980 00:00:00 GMT
+19:22:30.488414 http.c:792              <= Recv header, 0000000018 bytes (0x00000012)
+19:22:30.488416 http.c:804              <= Recv header: pragma: no-cache
+19:22:30.488418 http.c:792              <= Recv header, 0000000053 bytes (0x00000035)
+19:22:30.488419 http.c:804              <= Recv header: cache-control: no-cache, max-age=0, must-revalidate
+19:22:30.488421 http.c:792              <= Recv header, 0000000023 bytes (0x00000017)
+19:22:30.488423 http.c:804              <= Recv header: vary: Accept-Encoding
+19:22:30.488425 http.c:792              <= Recv header, 0000000045 bytes (0x0000002d)
+19:22:30.488426 http.c:804              <= Recv header: strict-transport-security: max-age=31536000
+19:22:30.488428 http.c:792              <= Recv header, 0000000037 bytes (0x00000025)
+19:22:30.488430 http.c:804              <= Recv header: date: Tue, 08 Dec 2026 18:22:29 GMT
+19:22:30.488432 http.c:792              <= Recv header, 0000000023 bytes (0x00000017)
+19:22:30.488434 http.c:804              <= Recv header: x-frame-options: DENY
+19:22:30.488436 http.c:792              <= Recv header, 0000000057 bytes (0x00000039)
+19:22:30.488437 http.c:804              <= Recv header: x-github-request-id: A194:112C31:1AB92E:48B442:6B184AE5
+19:22:30.488439 http.c:792              <= Recv header, 0000000040 bytes (0x00000028)
+19:22:30.488441 http.c:804              <= Recv header: x-github-edge-region: switzerlandnorth
+19:22:30.488443 http.c:792              <= Recv header, 0000000002 bytes (0x00000002)
+19:22:30.488446 http.c:804              <= Recv header:
+19:22:30.670439 http.c:845              == Info: Connection #0 to host github.com left intact
+To https://github.com/pungiu/baza-filmov.git
+ * [new branch]      main -> main
+updating local tracking ref 'refs/remotes/origin/main'
+branch 'main' set up to track 'origin/main'.
